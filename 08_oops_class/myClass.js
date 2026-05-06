@@ -1,19 +1,19 @@
-// class User {
-//   constructor(name, age) {
-//     this.name = name;
-//     this.age = age;
-//   }
+class User {
+  constructor(name, age) {
+    this.name = name;
+    this.age = age;
+  }
 
-//   isAdult() {
-//     if(this.age >= 18){
-//         console.log(`Hello ${this.name} you can vote`);
-//     }else{
-//         console.log(`${this.name} you can not vote`)
-//   }
+  isAdult() {
+    if(this.age >= 18){
+        console.log(`Hello ${this.name} you can vote`);
+    }else{
+        console.log(`${this.name} you can not vote`)
+  }
     
-//   } 
+  } 
   
-// }
+}
 
 // class User2 extends User {
 //   constructor(name, age, pass, email) {
