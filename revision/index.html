@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        class Person {
+  constructor(name) {
+    this.name = name;
+  }
+  sayHello() {
+    console.log("Hello, " + this.name);
+  }
+}
+
+const p1 = new Person("Ravi");
+console.log(p1.__proto__ === Person.prototype); // kya print hoga?
+console.log(typeof Person); // kya print hoga - "class" ya kuch aur?
+
+
+    </script>
+</body>
+</html>
